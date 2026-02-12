@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "conquestarmorreicompat",
+  "version": "1.0.0",
+  "name": "Conquest Medieval Arms REI Compatibility",
+  "description": "Adds REI support for Conquest Medieval Arms mod's arms station recipes",
+  "authors": [
+    "Arona74"
+  ],
+  "contact": {
+    "homepage": "https://github.com/arona74/ConquestMedievalArmsREICompat",
+    "sources": "https://github.com/arona74/ConquestMedievalArmsREICompat"
+  },
+  "license": "MIT",
+  "icon": "assets/conquestarmorreicompat/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.arona74.conquestarmorreicompat.ConquestArmorREICompatClientMod"
+    ],
+    "rei_client": [
+      "io.arona74.conquestarmorreicompat.rei.ConquestArmorREIPlugin"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "roughlyenoughitems": ">=12.0.0"
+  },
+  "suggests": {
+    "conq_medieval_arms-mod": ">=1.0.0"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [ "library" ],
+      "parent": {
+        "id": "conq_medieval_arms-mod",
+        "name": "Conquest Medieval Arms",
+        "description": "This mod adds REI compatibility for Conquest Medieval Arms"
+      }
+    }
+  }
+}
